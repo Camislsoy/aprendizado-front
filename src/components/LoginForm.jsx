@@ -9,8 +9,9 @@ const LoginForm = ({ setLogado }) => {
     event.preventDefault();
     setMensagem('');
 
-    const emailCadastrado = 'camila@estagiaria.com';
+    const emailCadastrado = 'teste@exemplo.com';
     const senhaCadastrada = '123456';
+
 
     if (email === '' || senha === '') {
       setMensagem('Por favor, preencha todos os campos!');
@@ -24,6 +25,12 @@ const LoginForm = ({ setLogado }) => {
   return (
     <div className="card shadow p-4 rounded" style={{ width: '350px' }}>
       <h3 className="text-center mb-4">Login</h3>
+      <p className="text-muted text-center" style={{ fontSize: '0.9rem' }}>
+            Acesso teste:<br />
+            Email: <strong>teste@exemplo.com</strong><br />
+            Senha: <strong>123456</strong>
+        </p>
+
 
       <form onSubmit={handleSubmit}>
       
